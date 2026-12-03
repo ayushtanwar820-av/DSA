@@ -229,6 +229,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0055-jump-game](https://github.com/ayushtanwar820-av/DSA/tree/master/0055-jump-game) |
+| [0070-climbing-stairs](https://github.com/ayushtanwar820-av/DSA/tree/master/0070-climbing-stairs) |
 | [0118-pascals-triangle](https://github.com/ayushtanwar820-av/DSA/tree/master/0118-pascals-triangle) |
 | [0410-split-array-largest-sum](https://github.com/ayushtanwar820-av/DSA/tree/master/0410-split-array-largest-sum) |
 | [1025-divisor-game](https://github.com/ayushtanwar820-av/DSA/tree/master/1025-divisor-game) |
@@ -268,6 +269,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/ayushtanwar820-av/DSA/tree/master/0002-add-two-numbers) |
 | [0029-divide-two-integers](https://github.com/ayushtanwar820-av/DSA/tree/master/0029-divide-two-integers) |
 | [0067-add-binary](https://github.com/ayushtanwar820-av/DSA/tree/master/0067-add-binary) |
+| [0070-climbing-stairs](https://github.com/ayushtanwar820-av/DSA/tree/master/0070-climbing-stairs) |
 | [0171-excel-sheet-column-number](https://github.com/ayushtanwar820-av/DSA/tree/master/0171-excel-sheet-column-number) |
 | [0202-happy-number](https://github.com/ayushtanwar820-av/DSA/tree/master/0202-happy-number) |
 | [0231-power-of-two](https://github.com/ayushtanwar820-av/DSA/tree/master/0231-power-of-two) |
@@ -341,6 +343,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Memoization
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/ayushtanwar820-av/DSA/tree/master/0070-climbing-stairs) |
 | [1137-n-th-tribonacci-number](https://github.com/ayushtanwar820-av/DSA/tree/master/1137-n-th-tribonacci-number) |
 ## Number Theory
 |  |
