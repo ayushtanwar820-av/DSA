@@ -79,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0090-subsets-ii](https://github.com/ayushtanwar820-av/DSA/tree/master/0090-subsets-ii) |
 | [0118-pascals-triangle](https://github.com/ayushtanwar820-av/DSA/tree/master/0118-pascals-triangle) |
 | [0198-house-robber](https://github.com/ayushtanwar820-av/DSA/tree/master/0198-house-robber) |
+| [0213-house-robber-ii](https://github.com/ayushtanwar820-av/DSA/tree/master/0213-house-robber-ii) |
 | [0216-combination-sum-iii](https://github.com/ayushtanwar820-av/DSA/tree/master/0216-combination-sum-iii) |
 | [0240-search-a-2d-matrix-ii](https://github.com/ayushtanwar820-av/DSA/tree/master/0240-search-a-2d-matrix-ii) |
 | [0303-range-sum-query-immutable](https://github.com/ayushtanwar820-av/DSA/tree/master/0303-range-sum-query-immutable) |
@@ -235,6 +236,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/ayushtanwar820-av/DSA/tree/master/0070-climbing-stairs) |
 | [0118-pascals-triangle](https://github.com/ayushtanwar820-av/DSA/tree/master/0118-pascals-triangle) |
 | [0198-house-robber](https://github.com/ayushtanwar820-av/DSA/tree/master/0198-house-robber) |
+| [0213-house-robber-ii](https://github.com/ayushtanwar820-av/DSA/tree/master/0213-house-robber-ii) |
 | [0410-split-array-largest-sum](https://github.com/ayushtanwar820-av/DSA/tree/master/0410-split-array-largest-sum) |
 | [1025-divisor-game](https://github.com/ayushtanwar820-av/DSA/tree/master/1025-divisor-game) |
 | [1137-n-th-tribonacci-number](https://github.com/ayushtanwar820-av/DSA/tree/master/1137-n-th-tribonacci-number) |
