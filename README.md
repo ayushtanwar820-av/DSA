@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0387-first-unique-character-in-a-string](https://github.com/ayushtanwar820-av/DSA/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/ayushtanwar820-av/DSA/tree/master/0389-find-the-difference) |
 | [0394-decode-string](https://github.com/ayushtanwar820-av/DSA/tree/master/0394-decode-string) |
+| [0402-remove-k-digits](https://github.com/ayushtanwar820-av/DSA/tree/master/0402-remove-k-digits) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/ayushtanwar820-av/DSA/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0412-fizz-buzz](https://github.com/ayushtanwar820-av/DSA/tree/master/0412-fizz-buzz) |
 | [0434-number-of-segments-in-a-string](https://github.com/ayushtanwar820-av/DSA/tree/master/0434-number-of-segments-in-a-string) |
@@ -255,6 +256,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0144-binary-tree-preorder-traversal](https://github.com/ayushtanwar820-av/DSA/tree/master/0144-binary-tree-preorder-traversal) |
 | [0234-palindrome-linked-list](https://github.com/ayushtanwar820-av/DSA/tree/master/0234-palindrome-linked-list) |
 | [0394-decode-string](https://github.com/ayushtanwar820-av/DSA/tree/master/0394-decode-string) |
+| [0402-remove-k-digits](https://github.com/ayushtanwar820-av/DSA/tree/master/0402-remove-k-digits) |
 | [0739-daily-temperatures](https://github.com/ayushtanwar820-av/DSA/tree/master/0739-daily-temperatures) |
 | [0844-backspace-string-compare](https://github.com/ayushtanwar820-av/DSA/tree/master/0844-backspace-string-compare) |
 | [0901-online-stock-span](https://github.com/ayushtanwar820-av/DSA/tree/master/0901-online-stock-span) |
@@ -330,6 +332,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0055-jump-game](https://github.com/ayushtanwar820-av/DSA/tree/master/0055-jump-game) |
+| [0402-remove-k-digits](https://github.com/ayushtanwar820-av/DSA/tree/master/0402-remove-k-digits) |
 | [0410-split-array-largest-sum](https://github.com/ayushtanwar820-av/DSA/tree/master/0410-split-array-largest-sum) |
 | [0881-boats-to-save-people](https://github.com/ayushtanwar820-av/DSA/tree/master/0881-boats-to-save-people) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/ayushtanwar820-av/DSA/tree/master/0921-minimum-add-to-make-parentheses-valid) |
@@ -531,6 +534,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Monotonic Stack
 |  |
 | ------- |
+| [0402-remove-k-digits](https://github.com/ayushtanwar820-av/DSA/tree/master/0402-remove-k-digits) |
 | [0739-daily-temperatures](https://github.com/ayushtanwar820-av/DSA/tree/master/0739-daily-temperatures) |
 | [0901-online-stock-span](https://github.com/ayushtanwar820-av/DSA/tree/master/0901-online-stock-span) |
 | [1019-next-greater-node-in-linked-list](https://github.com/ayushtanwar820-av/DSA/tree/master/1019-next-greater-node-in-linked-list) |
