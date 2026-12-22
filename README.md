@@ -256,6 +256,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0394-decode-string](https://github.com/ayushtanwar820-av/DSA/tree/master/0394-decode-string) |
 | [0739-daily-temperatures](https://github.com/ayushtanwar820-av/DSA/tree/master/0739-daily-temperatures) |
 | [0844-backspace-string-compare](https://github.com/ayushtanwar820-av/DSA/tree/master/0844-backspace-string-compare) |
+| [0901-online-stock-span](https://github.com/ayushtanwar820-av/DSA/tree/master/0901-online-stock-span) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/ayushtanwar820-av/DSA/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1003-check-if-word-is-valid-after-substitutions](https://github.com/ayushtanwar820-av/DSA/tree/master/1003-check-if-word-is-valid-after-substitutions) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/ayushtanwar820-av/DSA/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
@@ -504,6 +505,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0303-range-sum-query-immutable](https://github.com/ayushtanwar820-av/DSA/tree/master/0303-range-sum-query-immutable) |
+| [0901-online-stock-span](https://github.com/ayushtanwar820-av/DSA/tree/master/0901-online-stock-span) |
 ## Tree
 |  |
 | ------- |
@@ -527,4 +529,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0739-daily-temperatures](https://github.com/ayushtanwar820-av/DSA/tree/master/0739-daily-temperatures) |
+| [0901-online-stock-span](https://github.com/ayushtanwar820-av/DSA/tree/master/0901-online-stock-span) |
+## Data Stream
+|  |
+| ------- |
+| [0901-online-stock-span](https://github.com/ayushtanwar820-av/DSA/tree/master/0901-online-stock-span) |
 <!---LeetCode Topics End-->
