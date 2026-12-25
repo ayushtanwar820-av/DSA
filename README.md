@@ -80,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0055-jump-game](https://github.com/ayushtanwar820-av/DSA/tree/master/0055-jump-game) |
 | [0074-search-a-2d-matrix](https://github.com/ayushtanwar820-av/DSA/tree/master/0074-search-a-2d-matrix) |
 | [0078-subsets](https://github.com/ayushtanwar820-av/DSA/tree/master/0078-subsets) |
+| [0084-largest-rectangle-in-histogram](https://github.com/ayushtanwar820-av/DSA/tree/master/0084-largest-rectangle-in-histogram) |
 | [0090-subsets-ii](https://github.com/ayushtanwar820-av/DSA/tree/master/0090-subsets-ii) |
 | [0118-pascals-triangle](https://github.com/ayushtanwar820-av/DSA/tree/master/0118-pascals-triangle) |
 | [0198-house-robber](https://github.com/ayushtanwar820-av/DSA/tree/master/0198-house-robber) |
@@ -254,6 +255,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0032-longest-valid-parentheses](https://github.com/ayushtanwar820-av/DSA/tree/master/0032-longest-valid-parentheses) |
 | [0071-simplify-path](https://github.com/ayushtanwar820-av/DSA/tree/master/0071-simplify-path) |
+| [0084-largest-rectangle-in-histogram](https://github.com/ayushtanwar820-av/DSA/tree/master/0084-largest-rectangle-in-histogram) |
 | [0094-binary-tree-inorder-traversal](https://github.com/ayushtanwar820-av/DSA/tree/master/0094-binary-tree-inorder-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/ayushtanwar820-av/DSA/tree/master/0144-binary-tree-preorder-traversal) |
 | [0234-palindrome-linked-list](https://github.com/ayushtanwar820-av/DSA/tree/master/0234-palindrome-linked-list) |
@@ -542,6 +544,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Monotonic Stack
 |  |
 | ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/ayushtanwar820-av/DSA/tree/master/0084-largest-rectangle-in-histogram) |
 | [0402-remove-k-digits](https://github.com/ayushtanwar820-av/DSA/tree/master/0402-remove-k-digits) |
 | [0739-daily-temperatures](https://github.com/ayushtanwar820-av/DSA/tree/master/0739-daily-temperatures) |
 | [0901-online-stock-span](https://github.com/ayushtanwar820-av/DSA/tree/master/0901-online-stock-span) |
@@ -551,4 +554,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0901-online-stock-span](https://github.com/ayushtanwar820-av/DSA/tree/master/0901-online-stock-span) |
 | [1472-design-browser-history](https://github.com/ayushtanwar820-av/DSA/tree/master/1472-design-browser-history) |
+## Range Minimum/Maximum Query
+|  |
+| ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/ayushtanwar820-av/DSA/tree/master/0084-largest-rectangle-in-histogram) |
 <!---LeetCode Topics End-->
