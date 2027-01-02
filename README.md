@@ -239,6 +239,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0232-implement-queue-using-stacks](https://github.com/ayushtanwar820-av/DSA/tree/master/0232-implement-queue-using-stacks) |
 | [0387-first-unique-character-in-a-string](https://github.com/ayushtanwar820-av/DSA/tree/master/0387-first-unique-character-in-a-string) |
 | [0622-design-circular-queue](https://github.com/ayushtanwar820-av/DSA/tree/master/0622-design-circular-queue) |
+| [0933-number-of-recent-calls](https://github.com/ayushtanwar820-av/DSA/tree/master/0933-number-of-recent-calls) |
 ## Counting
 |  |
 | ------- |
@@ -543,6 +544,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0303-range-sum-query-immutable](https://github.com/ayushtanwar820-av/DSA/tree/master/0303-range-sum-query-immutable) |
 | [0622-design-circular-queue](https://github.com/ayushtanwar820-av/DSA/tree/master/0622-design-circular-queue) |
 | [0901-online-stock-span](https://github.com/ayushtanwar820-av/DSA/tree/master/0901-online-stock-span) |
+| [0933-number-of-recent-calls](https://github.com/ayushtanwar820-av/DSA/tree/master/0933-number-of-recent-calls) |
 | [1472-design-browser-history](https://github.com/ayushtanwar820-av/DSA/tree/master/1472-design-browser-history) |
 ## Tree
 |  |
@@ -577,6 +579,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0901-online-stock-span](https://github.com/ayushtanwar820-av/DSA/tree/master/0901-online-stock-span) |
+| [0933-number-of-recent-calls](https://github.com/ayushtanwar820-av/DSA/tree/master/0933-number-of-recent-calls) |
 | [1472-design-browser-history](https://github.com/ayushtanwar820-av/DSA/tree/master/1472-design-browser-history) |
 ## Range Minimum/Maximum Query
 |  |
